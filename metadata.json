@@ -1,0 +1,6 @@
+{
+  "name": "K9 추진장약 생산 최적화 시스템",
+  "description": "OEE 기반 실시간 병목 분석 및 생산 효율 모니터링 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

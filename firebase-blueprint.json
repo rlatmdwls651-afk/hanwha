@@ -1,0 +1,47 @@
+{
+  "firestore": {
+    "collections": {
+      "processes": {
+        "documents": {
+          "mixing": {
+            "name": "원료 혼합 (Mixing)",
+            "targetTaktTime": 60,
+            "order": 1
+          },
+          "charging": {
+            "name": "장약 충전 (Charging)",
+            "targetTaktTime": 45,
+            "order": 2
+          },
+          "packaging": {
+            "name": "포장 및 검사 (Packaging)",
+            "targetTaktTime": 50,
+            "order": 3
+          }
+        }
+      },
+      "logs": {
+        "description": "Production logs per process",
+        "schema": {
+          "processId": "string",
+          "startTime": "timestamp",
+          "endTime": "timestamp",
+          "goodQty": "number",
+          "badQty": "number",
+          "downtimeMs": "number",
+          "downtimeReason": "string",
+          "status": "string"
+        }
+      },
+      "settings": {
+        "documents": {
+          "general": {
+            "targetOee": 85,
+            "shiftStartTime": "08:00",
+            "shiftEndTime": "17:00"
+          }
+        }
+      }
+    }
+  }
+}
